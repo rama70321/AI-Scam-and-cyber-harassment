@@ -1,0 +1,14 @@
+Timestamp,Message,Prediction,Risk,Confidence,Indicators
+"2026-08-22 09:15:22","Hey, are we still meeting for lunch at 1 PM today?","NORMAL / SAFE","LOW","88.50%","No high-risk keywords or malicious indicators detected"
+"2026-08-22 09:20:45","URGENT: Your SBI bank account will be blocked within 24 hours. Update your KYC at http://sbi-fake.xyz","SCAM","HIGH","96.80%","Banking / Card Credential, Urgency / Coercion, KYC / Regulatory Threat, Suspicious Links / Actions"
+"2026-08-22 09:32:10","You are pathetic and ugly. I know where you live and I will make your life a living hell.","CYBER HARASSMENT","HIGH","94.30%","Direct Threat / Violence, Doxxing / Blackmail, Severe Cyberbullying / Abuse"
+"2026-08-22 09:41:00","Flat 70% OFF on all branded shoes! Mega Weekend Clearance Sale at City Center Mall.","SPAM","MEDIUM","89.20%","No high-risk keywords or malicious indicators detected"
+"2026-08-22 09:48:30","CONGRATULATIONS! You won ₹1,00,000 lottery. Click bit.ly/claim-prize now!","SCAM","HIGH","98.10%","Prize / Lottery / Rewards, Suspicious Links / Actions"
+"2026-08-22 09:50:15","Please review the attached project documentation and let me know your thoughts.","NORMAL / SAFE","LOW","91.40%","No high-risk keywords or malicious indicators detected"
+2026-08-22 10:02:10,"Congratulations! You have won ₹50,000 in our lucky draw. To claim your prize, send your OTP and bank account details immediately. Click here: http://claim-prize.example",SCAM,HIGH,62.29%,"OTP / PIN Request, Banking / Card Credential, Urgency / Coercion, Prize / Lottery / Rewards, Suspicious Links / Actions"
+2026-08-22 10:02:21,"Congratulations! You have won ₹50,000 in our lucky draw. To claim your prize, send your OTP and bank account details immediately. Click here: http://claim-prize.example",SCAM,HIGH,62.29%,"OTP / PIN Request, Banking / Card Credential, Urgency / Coercion, Prize / Lottery / Rewards, Suspicious Links / Actions"
+2026-08-22 10:02:22,"Congratulations! You have won ₹50,000 in our lucky draw. To claim your prize, send your OTP and bank account details immediately. Click here: http://claim-prize.example",SCAM,HIGH,62.29%,"OTP / PIN Request, Banking / Card Credential, Urgency / Coercion, Prize / Lottery / Rewards, Suspicious Links / Actions"
+2026-08-22 10:03:11,“You are useless. I will keep messaging you until you respond. You can't escape me.”,NORMAL / SAFE,LOW,29.59%,No high-risk keywords or malicious indicators detected
+2026-08-22 10:03:29,“You are useless. I will keep messaging you until you respond. You can't escape me.”,NORMAL / SAFE,LOW,29.59%,No high-risk keywords or malicious indicators detected
+2026-08-22 11:28:17,"you cant escape from me 
+",NORMAL / SAFE,LOW,30.87%,No high-risk keywords or malicious indicators detected
